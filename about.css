@@ -1,0 +1,410 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header-top {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav p {
+    text-align: center;
+    flex: 1;
+}
+
+nav p a {
+    font-weight: 600;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+nav p a:hover {
+    text-decoration: underline;
+}
+
+nav select {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.header ul a {
+    text-decoration: none;
+    color: #000000;
+}
+.header ul a:hover {
+    text-decoration: underline;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.search-box {
+    background-color: #F5F5F5;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    background-color: #F5F5F5;
+    border: none;
+    border-radius: 4px;
+}
+
+.wishlist-cart a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.burger-icon {
+    display: none;
+}
+
+.auth-page {
+    margin-top: 50px;
+}
+
+.auth-span {
+    color: #b3b3b3;
+}
+
+.story {
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    gap: 60px;
+}
+
+.story-info {
+    max-width: 450px;
+}
+
+.story-info h2 {
+    font-size: 54px;
+}
+
+.story-info p {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.story-image {
+    width: 705px;
+}
+
+.story-image img {
+    width: 600px;
+}
+
+.categories {
+    margin-top: 140px;
+    margin-bottom: 40px;
+}
+
+.category-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.category-card {
+    width: 200px;
+    height: 170px;
+    border: 1px solid #0000004D;
+    border-radius: 4px;
+    text-align: center;
+    padding-top: 25px;
+}
+
+.category-card-active {
+    width: 200px;
+    height: 170px;
+    background-color: #DB4444;
+    border: 1px solid #0000004D;
+    border-radius: 4px;
+    text-align: center;
+    padding-top: 25px;
+    color: #FFFFFF;
+}
+
+.category-card .fa-solid {
+    font-size: 36px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.category-card .fa-regular {
+    font-size: 36px;
+}
+
+.category-card-active .fa-dollar-sign {
+    font-size: 36px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.card-p {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.card-team {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 140px;
+}
+
+.card {
+    width: 300px;
+    height: 564px;
+    gap: 30px;
+}
+
+.card-image {
+    background-color: #F5F5F5;
+}
+
+.card-image img {
+    width: 236px;
+    height: 391px;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+
+.card-info {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.card-info h3 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 140px;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.feature-icon {
+    font-size: 24px;
+}
+
+footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    margin-top: 140px;
+    padding-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-column h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-column h4 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    margin-bottom: 20px;
+}
+
+.subscribe-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #FAFAFA;
+    border-radius: 4px;
+    padding: 12px 16px;
+}
+
+.subscribe-box input {
+    background-color: #000000;
+    border: none;
+    color: #FFFFFF;
+}
+
+.download-options {
+    display: flex;
+    gap: 8px;
+}
+
+.app-stores {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.social-icons {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+.footer-column a:hover {
+    text-decoration: underline;
+    color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        display: none;
+    }
+
+    .header ul {
+        display: none;
+    }
+
+    .header-tools {
+        display: none;
+    }
+
+    .burger-icon {
+        display: flex;
+    }
+
+    .auth-page {
+        margin-left: 20px;
+    }
+
+    .story {
+        flex-direction: column;
+    }
+
+    .story-image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 450px;
+    }
+
+    .story-image img {
+        width: 100%;
+    }
+
+    .category-row {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-team {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .categories {
+        margin-top: 50px;
+    }
+
+    .card-team {
+        margin-top: 50px;
+    }
+
+    .features {
+        margin-top: 50px;
+        flex-direction: column;
+    }
+
+    footer {
+        margin-top: 60px;
+        padding: 40px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        /* align-items: flex-start; */
+    }
+
+    .footer-column {
+        text-align: center;
+        width: 100%;
+    }
+
+    .subscribe-box {
+        justify-content: center;
+        max-width: 300px;
+        margin: 0 auto 20px auto;
+    }
+
+    .download-options {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+}

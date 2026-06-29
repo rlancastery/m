@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header-top {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav p {
+    text-align: center;
+    flex: 1;
+}
+
+nav p a {
+    font-weight: 600;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+nav p a:hover {
+    text-decoration: underline;
+}
+
+nav select {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.header ul a {
+    text-decoration: none;
+    color: #000000;
+}
+.header ul a:hover {
+    text-decoration: underline;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.burger-icon {
+    display: none;
+}
+
+.search-box {
+    background-color: #F5F5F5;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    background-color: #F5F5F5;
+    border: none;
+    border-radius: 4px;
+}
+
+.wishlist-cart a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.auth-page {
+    margin-top: 50px;
+    display: flex;
+    gap: 12px;
+}
+
+.auth-span {
+    color: #b3b3b3;
+}
+
+.account {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.account-left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.menu ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.menu ul li {
+    margin-top: 8px;
+}
+
+.red {
+    color: #db4444;
+}
+
+.profile {
+    box-shadow: 0px 1px 13px rgba(0, 0, 0, 0.05);
+    padding: 40px 80px;
+    border-radius: 4px;
+}
+
+.profile h2 {
+    font-size: 20px;
+    color: #db4444;
+    margin-bottom: 24px;
+}
+
+.profile-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 50px;
+}
+
+.profile-input input {
+    background-color: #F5F5F5;
+    border: none;
+    padding: 10px 20px; 
+    border-radius: 4px;
+}
+
+.password-change {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.password-change input {
+    background-color: #F5F5F5;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 0;
+}
+
+.profile-btn {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.profile-btn button:first-child {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    padding: 16px 48px;
+}
+
+.profile-btn button:last-child {
+    background-color: #db4444;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    padding: 16px 48px;
+}
+
+footer {
+    background-color: #000000;
+    color: #FFFFFF;
+    margin-top: 140px;
+    padding-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 20px; */
+}
+
+.footer-column h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-column h4 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    margin-bottom: 20px;
+}
+
+.subscribe-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #FAFAFA;
+    border-radius: 4px;
+    padding: 12px 16px;
+}
+
+.subscribe-box input {
+    background-color: #000000;
+    border: none;
+    color: #FFFFFF;
+}
+
+.download-options {
+    display: flex;
+    gap: 8px;
+}
+
+.app-stores {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.social-icons {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+.footer-column a:hover {
+    text-decoration: underline;
+    color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .auth-page_image {
+        display: none;
+    }
+
+    .auth-page_form {
+        width: 100%;
+    }
+
+    .header-top {
+        display: none;
+    }
+
+    .header ul {
+        display: none;
+    }
+
+    .header-tools {
+        display: none;
+    }
+
+    .burger-icon {
+        display: flex;
+    }
+
+    .auth-page {
+        margin-left: 20px;
+    }
+
+    .account {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .account-left {
+        margin: 20px;
+    }
+
+    .profile {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        width: 450px;
+    }
+
+    footer {
+        margin-top: 60px;
+        padding: 40px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-column {
+        text-align: center;
+        width: 100%;
+    }
+
+    .subscribe-box {
+        justify-content: center;
+        max-width: 300px;
+        margin: 0 auto 20px auto;
+    }
+
+    .download-options {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+}
+
